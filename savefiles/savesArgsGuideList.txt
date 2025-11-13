@@ -1,0 +1,12 @@
+THIS TEXT FILE SHOWS THE ARGUMENTS REQUIRED FOR SPECIFIC OBJECTS IN THE JSON FILE
+
+
+PLAYER - sizePerFrame[0], speed[1], maxHP[2], baseDMG[3], sizeScale[4], experience[5], shootCooldown[6], atkRange[7], projectiles[8], bulletSpread[9]
+
+BASE ENEMY - sizePerFrame[0], speed[1], maxHP[2], baseDMG[3], atkCooldown[4], expWorth[5]
+
+RANGED ENEMY - sizePerFrame[0], speed[1], maxHP[2], baseDMG[3], atkCooldown[4], expWorth[5], atkRange[6], sizeScale[7]
+
+PLAYER BULLET - speed[0], knockback[1], kbDuration[2], scale[3]
+
+ENEMY PROJECTILE - speed[0], scale[1]

@@ -1,0 +1,112 @@
+{ 
+    "GRAPHICS":
+    {
+        "heroSprite": "mainSpriteSheet.png",
+        "heroWeaponImage": "playersgun.png",
+        "heroBulletImage": "bullet2.png",
+        "heroRocketImage": "gameIcon.png",
+
+        "baseEnemySprite": "lowEnemySpriteSheet1.png",
+        "rangeEnemySprite": "rangedEnemySpriteSheet2.png",
+        "enemyBulletImage": "enemyBullet1.png",
+
+        "cursor": "cursor.png",
+
+        "gameBackground": "gameBG1.png",
+        "gameBGShade": "bgShade.png",
+        "pauseBG": "pausebg.png",
+        "menuBG": "menuBG.png",
+        "gameIcon": "gameIcon.png",
+        
+        "waveFont": "waveFont.ttf",
+        "titleFont": "titleFont.ttf",
+        "mainFont": "mainFont.ttf",
+        "cuteFont": "cuteFont.ttf",
+        
+        "menuBackground": "gameIcon.png",
+        "lvlUpCard": "upgCard1.png",
+        "healthbar": "hpBar.png",
+        "healthfill": "hpfill.png",
+        "expBar": "xpBar.png",
+        "expfill": "xpFill.png",
+        "expProjectile": "expProjectile.png",
+
+        "RANGE_ENEMY_BULLETOFFSET": [36,34],
+
+        "PLAYERBAR_SIZE": [500, 40],
+        "HEALTH_BAR_TXT_FONTCOL": [255,255,255],
+        "HEALTH_PERCENTCOLOR": [255,255,255],
+        "EXP_BAR_OFFSET": 10,
+        "STATUSBAR_FILLPOS": [49,5],
+
+        "PLAYER_BAR_OFFSET": 15,
+        
+        "WAVENUM_COLOR": [255,255,255],
+        "WAVENUM_OFFSET": 15,
+        "TIMELEFT_OFFSET": 10,
+
+        "LVLUPFONT_COLOR": [255,255,255],
+        "TAKEUPGRADE_BORDERCOLOR": [219,219,219],
+        "TAKEUPGRADE_BORDERSIZE": [4,4],
+        "TAKEUPGRADE_BUTTONSIZE": [125,75],
+        "TAKEUPGRADE_FILLCOLOR": [59,59,59],
+        "TAKEUPGRADE_HOVERCOLOR": [80,80,80],
+        "TAKEUPGRADE_CLICKCOLOR": [40,40,40],
+        "TAKEUPGRADE_OFFSET": 15,
+
+        "ENEMYDAMAGED_COLOR": [255,255,255],
+        "ENEMYDAMAGED_ALPHA": 8,
+        "PLAYERDAMAGED_COLOR": [255,50,50],
+        "PLAYERDAMAGED_ALPHA": 40,
+        "PLAYERGAINEXP_COLOR": [255,255,50],
+        "PLAYERGAINEXP_ALPHA": 40,
+        "PLAYERLVLUP_COLOR": [255,50,255],
+        "PLAYERLVLUP_ALPHA": 40,
+
+        "playerWeaponArgs": [[71,71], [12,8]],
+        "playerArgs": [9]
+    },
+
+    "SOUND_EFFECTS":
+    {
+        "playerShoot": "playerShoot1.wav",
+        "button": "button.wav",
+        "playerHurt": "playerHurt.wav",
+        "enemyShoot": "enemyShoot.wav",
+        "mouseClick": "waveComplete1.wav",
+        "upgCard": "cardSfx1.wav"
+    },
+
+    "ATTRIBUTES": 
+    {
+        "PLAYER": [[86,86], 4, 20, 3, 0.95, 0, 0.4, 250, 1, 15],
+        "BASE_ENEMY": [[65,65], 1.25, 6, 2.5, 1, 2],
+        "RANGE_ENEMY": [[93,93], 1.1, 5, 2, 2, 3, 450, 0.65],
+
+        "PLAYER_BULLET": [15, 3, 10, 0.8],
+        "ENEMY_BULLET": [3.5, 0.8],
+
+        "BASE_ENEMY_SPAWNRATE": 1.5,
+        "BASE_ENEMY_SPAWNRATE_INCREMENT": 0.05,
+        "RANGE_ENEMY_SPAWNRATE": 5,
+        "RANGE_ENEMY_SPAWNRATE_INCREMENT": 0.04,
+
+        "PLAYER_STARTING_EXPREQ": 10,
+        "PLAYER_EXPREQ_CURVE": 1.1,
+        "BASE_ENEMYSTATS_INCREMENT": 1.2,
+        "RANGE_ENEMYSTATS_INCREMENT": 1.2,
+
+        "BASE_TIME_PERWAVE": 30,
+        "TIME_PERWAVE_INCREMENT": 1.3,
+
+        "HEAL_DESPAWNTIME": 15
+    },
+
+    "SYSTEM":
+    {
+        "FPS": 80,
+        "NUM_OF_ANIMATION_FRAMES": 10,
+        "ANIMATION RATE": 0.15,
+        "GAME_BGSIZE": [392,200]
+    }
+}
